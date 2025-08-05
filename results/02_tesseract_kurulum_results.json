@@ -1,0 +1,71 @@
+{
+  "görev": "02_tesseract_kurulum",
+  "açıklama": "Tesseract OCR Kurulumu ve Kullanımı - Basit OCR",
+  "tarih": "2025-08-05 14:16:07",
+  "tesseract_versiyon": "5.5.0.20241111",
+  "dil_paketleri": [
+    "eng",
+    "osd",
+    "tur"
+  ],
+  "kimlik1": {
+    "dosya": "images/kimlik1.jpg",
+    "boyut": "864x486",
+    "basit_ocr": "| TÜRKİYE CUMHURİYETİ KİMLİK KARTI\n| REPUBLIC OF TURKEY IDENTİTY CARD\n3 si\n\nTO İn No / kli Soyatı/ Simame\n\n(82345678902 TÜRKOĞLU\n\nen tan\n\nMELEK NUR\n\ncn <\n29.054993 (K/F si fiğ\nJe a asla YA\n\n11234567 TC/TUR\n\n214 07. 2024 i\n\n",
+    "tespit_edilen_alanlar": {
+      "T.C. Kimlik No": [],
+      "Ad Soyad": [
+        "| TÜRKİYE CUMHURİYETİ KİMLİK KARTI",
+        "| REPUBLIC OF TURKEY IDENTİTY CARD",
+        "(82345678902 TÜRKOĞLU",
+        "MELEK NUR",
+        "11234567 TC/TUR"
+      ],
+      "Baba Adı": [],
+      "Anne Adı": [],
+      "Doğum Yeri": [],
+      "Doğum Tarihi": [],
+      "Seri No": []
+    },
+    "karakter_sayisi": 223
+  },
+  "kimlik2": {
+    "dosya": "images/kimlik2.jpeg",
+    "boyut": "300x168",
+    "basit_ocr": "TORKİYE CUMHURİYETİ KİMLİK KARTI\nELİN OF TURKEY DENEY CARD.\n\n1345678901.\n\nKARAÇANOĞUU\n\nÖMER SELİM\n\n15101956,\nMO0AS9153.\n\n17.08.2024\n\n(\nD74\nmedi!\n\nTEMÜR\n\nLG)\n",
+    "tespit_edilen_alanlar": {
+      "T.C. Kimlik No": [],
+      "Ad Soyad": [
+        "TORKİYE CUMHURİYETİ KİMLİK KARTI",
+        "ELİN OF TURKEY DENEY CARD.",
+        "KARAÇANOĞUU",
+        "ÖMER SELİM",
+        "MO0AS9153.",
+        "TEMÜR"
+      ],
+      "Baba Adı": [],
+      "Anne Adı": [],
+      "Doğum Yeri": [],
+      "Doğum Tarihi": [],
+      "Seri No": []
+    },
+    "karakter_sayisi": 157
+  },
+  "karsilastirma": {
+    "kimlik1_karakter_sayisi": 223,
+    "kimlik2_karakter_sayisi": 157,
+    "ortak_kelime_sayisi": 5,
+    "ortak_kelimeler": [
+      "turkey",
+      "karti",
+      "cumhuri̇yeti̇",
+      "of",
+      "ki̇mli̇k"
+    ]
+  },
+  "notlar": {
+    "basit_ocr": "Gri tonlama ile basit OCR okuma",
+    "tespit_edilen_alanlar": "Kimlik kartındaki önemli alanların otomatik tespiti",
+    "sonraki_gorev": "Gelişmiş OCR (gürültü azaltma, eşikleme) bir sonraki görevde yapılacak"
+  }
+}

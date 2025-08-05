@@ -1,0 +1,31 @@
+# OCR Projesi Gerekli Kütüphaneler
+# ===================================
+
+# Temel görüntü işleme
+opencv-python
+Pillow
+numpy
+
+# Görselleştirme
+matplotlib
+
+# OCR kütüphaneleri
+pytesseract
+
+# Görüntü işleme için ek kütüphaneler
+scikit-image
+
+# NLP için (ileri seviye görevler)
+spacy
+
+# Tablo tanıma için
+camelot-py
+
+# Layout analizi için
+layoutparser
+
+# Metin işleme
+regex
+
+# Levenshtein mesafesi için
+python-Levenshtein

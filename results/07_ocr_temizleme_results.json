@@ -1,0 +1,40 @@
+{
+  "görev": "07_ocr_temizleme",
+  "açıklama": "OCR Sonuçlarını Temizleme (Regex ve String İşleme)",
+  "tarih": "2025-08-05 15:00:30",
+  "dosyalar": [
+    "fis1.jpg",
+    "fis2.jpg",
+    "kimlik1.jpg",
+    "kimlik2.jpeg"
+  ],
+  "istatistikler": {
+    "fis1.jpg": {
+      "toplam_kelime": 88,
+      "temizlenen_kelime": 43,
+      "toplam_degisiklik": 46
+    },
+    "fis2.jpg": {
+      "toplam_kelime": 66,
+      "temizlenen_kelime": 43,
+      "toplam_degisiklik": 46
+    },
+    "kimlik1.jpg": {
+      "toplam_kelime": 55,
+      "temizlenen_kelime": 30,
+      "toplam_degisiklik": 31
+    },
+    "kimlik2.jpeg": {
+      "toplam_kelime": 20,
+      "temizlenen_kelime": 13,
+      "toplam_degisiklik": 15
+    }
+  },
+  "temizleme_fonksiyonlari": [
+    "temizle_ozel_karakterler",
+    "duzelt_karakter_karisikliklari",
+    "normalizasyon_boşluklar",
+    "temizle_satir_sonu_karakterleri",
+    "duzelt_turkce_karakterler"
+  ]
+}

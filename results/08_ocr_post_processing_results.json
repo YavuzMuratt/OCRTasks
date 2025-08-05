@@ -1,0 +1,52 @@
+{
+  "görev": "08_ocr_post_processing",
+  "açıklama": "OCR Post-Processing ve Düzeltme (Levenshtein Distance + Akıllı Algoritmalar)",
+  "tarih": "2025-08-05 15:07:24",
+  "dosyalar": [
+    "fis1.jpg",
+    "fis2.jpg",
+    "kimlik1.jpg",
+    "kimlik2.jpeg"
+  ],
+  "istatistikler": {
+    "fis1.jpg": {
+      "toplam_kelime": 88,
+      "duzeltilen_kelime": 43,
+      "tc_duzeltmeleri": 3,
+      "tarih_duzeltmeleri": 1,
+      "kelime_duzeltmeleri": 13,
+      "karakter_duzeltmeleri": 26
+    },
+    "fis2.jpg": {
+      "toplam_kelime": 66,
+      "duzeltilen_kelime": 23,
+      "tc_duzeltmeleri": 2,
+      "tarih_duzeltmeleri": 0,
+      "kelime_duzeltmeleri": 6,
+      "karakter_duzeltmeleri": 15
+    },
+    "kimlik1.jpg": {
+      "toplam_kelime": 55,
+      "duzeltilen_kelime": 12,
+      "tc_duzeltmeleri": 1,
+      "tarih_duzeltmeleri": 0,
+      "kelime_duzeltmeleri": 6,
+      "karakter_duzeltmeleri": 5
+    },
+    "kimlik2.jpeg": {
+      "toplam_kelime": 20,
+      "duzeltilen_kelime": 9,
+      "tc_duzeltmeleri": 0,
+      "tarih_duzeltmeleri": 1,
+      "kelime_duzeltmeleri": 5,
+      "karakter_duzeltmeleri": 3
+    }
+  },
+  "kullanilan_algoritmalar": [
+    "Levenshtein Distance",
+    "TC Kimlik No Format Kontrolü",
+    "Tarih Format Kontrolü",
+    "Türkçe Kelime Sözlüğü",
+    "Karakter Karışıklığı Düzeltme"
+  ]
+}

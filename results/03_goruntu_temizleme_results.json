@@ -1,0 +1,51 @@
+{
+  "görev": "03_goruntu_temizleme",
+  "açıklama": "OCR Öncesi Görüntü Temizleme Teknikleri",
+  "tarih": "2025-08-05 14:33:05",
+  "uygulanan_teknikler": [
+    "Grileştirme (Grayscale)",
+    "Eşikleme (Thresholding)",
+    "Gürültü Azaltma (Noise Reduction)",
+    "Gaussian Blur",
+    "Erode-Dilate İşlemleri",
+    "Morfolojik İşlemler"
+  ],
+  "test_goruntuleri": {
+    "test1": {
+      "dosya_yolu": "images/test1.png",
+      "boyut": "189x50",
+      "uygulanan_islemler": [
+        "grileştirme",
+        "esikleme",
+        "gurultu_azaltma",
+        "erode_dilate",
+        "gelismis_temizleme"
+      ],
+      "notlar": "Görselleştirmeler script çalıştırılırken gösterilir"
+    },
+    "test2": {
+      "dosya_yolu": "images/test2.png",
+      "boyut": "114x57",
+      "uygulanan_islemler": [
+        "grileştirme",
+        "esikleme",
+        "gurultu_azaltma",
+        "erode_dilate",
+        "gelismis_temizleme"
+      ],
+      "notlar": "Görselleştirmeler script çalıştırılırken gösterilir"
+    },
+    "test3": {
+      "dosya_yolu": "images/test3.jpeg",
+      "boyut": "1600x1200",
+      "uygulanan_islemler": [
+        "grileştirme",
+        "esikleme",
+        "gurultu_azaltma",
+        "erode_dilate",
+        "gelismis_temizleme"
+      ],
+      "notlar": "Görselleştirmeler script çalıştırılırken gösterilir"
+    }
+  }
+}

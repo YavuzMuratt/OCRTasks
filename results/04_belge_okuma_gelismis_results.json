@@ -1,0 +1,56 @@
+{
+  "görev": "04_belge_okuma_gelismis",
+  "açıklama": "Gelişmiş görüntü işleme ile fiş OCR",
+  "tarih": "2025-08-05 14:41:29",
+  "uygulanan_teknikler": [
+    "Gürültü Azaltma (fastNlMeansDenoising)",
+    "Keskinleştirme",
+    "CLAHE Kontrast Artırma",
+    "Gelişmiş Eşikleme",
+    "Optimize Edilmiş OCR Ayarları"
+  ],
+  "fişler": {
+    "fis1": {
+      "dosya": "images/fis1.jpg",
+      "boyut": "293x530",
+      "bolge_sonuclari": [
+        {
+          "bolge_no": 1,
+          "konum": {
+            "x": 0,
+            "y": 0,
+            "w": 293,
+            "h": 530
+          },
+          "metin": "ÖRNEK İŞLETME\nDEMİRCİKARA MAH. 1431 SOK. NO:12\n0242 311 41 21\nANTALYA\nTARİH : 07.05.2018 SAAT : 20\nSATIŞN0 :2 SATIŞ © AKİT\nKASİYER < AHMET\nöö2a6586 (1 ADET X 15,00)\nSÖRNEK ÜRÜN 1 15,00\n(48640981 (1 ADET X 5,75)\nÖRNEK, ÜRÜN 2 EE\n69167402575 (2 ADET X 12,00)\nÖRMEK, ÜRÜN 3 24,00\n“3691728000108. (İ ADET K 18,86)\nÖRNEK, ÜRÜN 4 19,85\n2690891605254 (3 ADET X 8.50)\nÖRNEK. ÜRÜN 5 25,50\nALINAN PARA 100,00\nPARA ÜSTÜ, 8.80\nGENEL TOPLAM 80,20\nKOV FİŞİ DEĞİLDİR",
+          "tum_sonuclar": {
+            "basit": "ÖRNEK İŞLETME\nDEMİRCİKARA MAH. 1431 SOK. NO:12\n0242 311 41 21\nANTALYA\nTARİH : 07.05.2018 SAAT : 20\nSATIŞN0 :2 SATIŞ © AKİT\nKASİYER < AHMET\nöö2a6586 (1 ADET X 15,00)\nSÖRNEK ÜRÜN 1 15,00\n(48640981 (1 ADET X 5,75)\nÖRNEK, ÜRÜN 2 EE\n69167402575 (2 ADET X 12,00)\nÖRMEK, ÜRÜN 3 24,00\n“3691728000108. (İ ADET K 18,86)\nÖRNEK, ÜRÜN 4 19,85\n2690891605254 (3 ADET X 8.50)\nÖRNEK. ÜRÜN 5 25,50\nALINAN PARA 100,00\nPARA ÜSTÜ, 8.80\nGENEL TOPLAM 80,20\nKOV FİŞİ DEĞİLDİR",
+            "gelismis": "ORNEKTSLETME\nDEMTRCIKARAMAH1431SOKND212\n02423114121\nANTALYA\nTARIHo07052018SAAT2sa0\nSATISN052 SATISAKIT\nKASIYERAHMET\n62a65861ADETX1500Y\nSRNEKRON1 1500\n48640981C1ADETX575\nGRNEKRN2 EE\nB691674002575K2ADETX1200\nRMEKURUN3 2400\nB691728000108ADETK1886J\nRNEKRUN4 1985\n26908916052543DETX850\nCRNEKURUN5 2550\nALINANPARA 10000\nPARASTU 880\nGEMELTOPLAM 8020\nKOVFiSiDEGILDIR",
+            "sayilar": ".14310.212\n02423114121\n\n07.05.201820\n052\n626586115,00\n\n1 15,00\n4864098115,75\n\n,2\n691674002575212,00\n,3 24,00\n3691728000108.18,86\n,4 19,85\n269089160525438.50\n.5 25,50\n100,00\n, 8.80\n80,20"
+          }
+        }
+      ]
+    },
+    "fis2": {
+      "dosya": "images/fis2.jpg",
+      "boyut": "294x512",
+      "bolge_sonuclari": [
+        {
+          "bolge_no": 1,
+          "konum": {
+            "x": 0,
+            "y": 0,
+            "w": 294,
+            "h": 512
+          },
+          "metin": "Ingenico Bronp\nTest3\nMaslak?\nARI 3 Binasil\nSariyerl\nSariyerl 23456789856\nTARİH O: 17 21042014\nSAAT : 15 : 25 :47\nFİŞNO : 0002\nESMİ X18 x15,00\nMUAYENE KATKI FAYI\nTOPRDY «2. 29\nTOPLAM *15) 00\nTEK 00868113394)\nMUAYENE K PAYI x*14,00)\nGENEL TOP. 29/00)\nMAKİT «29,00\nKASİYER £ KASIYERİ\nMERSUS : 2345678909876543\nEKU NO s 0001 2 Nor0a21\nOK Ji wezaonoloz",
+          "tum_sonuclar": {
+            "basit": "Ingenico Bronp\nTest3\nMaslak?\nARI 3 Binasil\nSariyerl\nSariyerl 23456789856\nTARİH O: 17 21042014\nSAAT : 15 : 25 :47\nFİŞNO : 0002\nESMİ X18 x15,00\nMUAYENE KATKI FAYI\nTOPRDY «2. 29\nTOPLAM *15) 00\nTEK 00868113394)\nMUAYENE K PAYI x*14,00)\nGENEL TOP. 29/00)\nMAKİT «29,00\nKASİYER £ KASIYERİ\nMERSUS : 2345678909876543\nEKU NO s 0001 2 Nor0a21\nOK Ji wezaonoloz",
+            "gelismis": "IngenicoBronp\nTest3\nMaslak2\nARI3Binasil\nSariyerl\nSariyerl23456789856\nTARHOs1721042014\nSAAT 152547\nFNO 0002\nESMI X18 x1500\nMUAYENE KATKI FAYI\nTOPRDY 229\nTOPLAM 15700\nTEK 00868113394\nMUAYENEKPAYI x1400j\nGENELTOP x29700\nMAKIT x2900\nKASYERKASIYERE\nMERSUS2345678909876543\nEKUNOsd001 2Nor0a21\nOKOJiwezaonoloz",
+            "sayilar": "3\n2\n3\n123456789856\n1721042014\n15.2547\n0 0002\n18 15,00\n2.29\n15700\n00868113394\n14,00\n. 29700\n29,00\n.2345678909876543\n00001 20021\n7"
+          }
+        }
+      ]
+    }
+  }
+}
